@@ -1,0 +1,21 @@
+[21280:14372:0430/220109.364:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[21280:16244:0430/220109.409:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[21280:14372:0430/220109.447:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[17880:13704:0430/220118.796:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-223EAA191198ED054D11417444FCD941 will be ignored
+[21280:14568:0430/220118.894:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[5732:19120:0430/225553.597:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[5732:19120:0430/225553.597:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[5732:19120:0430/225553.597:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[5732:19120:0430/225553.597:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1x1 (100% of ideal size)
+[5732:19120:0430/225553.686:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[5732:19120:0430/225553.715:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[5732:19120:0430/225553.779:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1537x833
+[5732:19120:0430/225553.779:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 1x1 to 1537x833 (100% of ideal size)
+[20760:18600:0430/225555.821:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 8-EC21A5BEB9D921CD7E14FDE0F7BF2250 will be ignored
+[5732:19120:0430/225555.821:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[5732:19120:0430/225555.821:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[5732:19120:0430/225555.821:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1537x833
+[5732:19120:0430/225555.821:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1537x833 (100% of ideal size)
+[5732:19120:0430/225556.473:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1537x833
+[21280:14372:0430/233907.357:ERROR:device_event_log_impl.cc(196)] [23:39:07.269] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Eleman bulunamadı. (0x490)
+[21280:14372:0430/234123.651:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

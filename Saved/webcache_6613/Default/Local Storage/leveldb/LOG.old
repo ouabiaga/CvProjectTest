@@ -1,0 +1,36 @@
+2026/04/27-21:45:33.558 1c14 Reusing MANIFEST C:\Users\user\Documents\Unreal Projects\cvProject\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/27-21:45:33.567 1c14 Recovering log #12
+2026/04/27-21:45:33.569 1c14 Reusing old log C:\Users\user\Documents\Unreal Projects\cvProject\Saved\webcache_6613\Default\Local Storage\leveldb/000012.log 
+2026/04/27-21:57:20.157 48b8 Level-0 table #16: started
+2026/04/27-21:57:20.163 48b8 Level-0 table #16: 74378 bytes OK
+2026/04/27-21:57:20.169 48b8 Delete type=0 #12
+2026/04/27-21:57:20.170 48b8 Compacting 4@0 + 1@1 files
+2026/04/27-21:57:20.176 48b8 Generated table #17@0: 8 keys, 26122 bytes
+2026/04/27-21:57:20.176 48b8 Compacted 4@0 + 1@1 files => 26122 bytes
+2026/04/27-21:57:20.178 48b8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/27-21:57:20.179 48b8 Delete type=2 #7
+2026/04/27-21:57:20.179 48b8 Delete type=2 #9
+2026/04/27-21:57:20.179 48b8 Delete type=2 #11
+2026/04/27-21:57:20.179 48b8 Delete type=2 #13
+2026/04/27-21:57:20.179 48b8 Delete type=2 #16
+2026/04/27-22:06:10.553 48b8 Level-0 table #19: started
+2026/04/27-22:06:10.558 48b8 Level-0 table #19: 80350 bytes OK
+2026/04/27-22:06:10.560 48b8 Delete type=0 #15
+2026/04/27-22:41:42.546 48b8 Level-0 table #21: started
+2026/04/27-22:41:42.552 48b8 Level-0 table #21: 81110 bytes OK
+2026/04/27-22:41:42.556 48b8 Delete type=0 #18
+2026/04/27-22:42:52.756 48b8 Level-0 table #23: started
+2026/04/27-22:42:52.762 48b8 Level-0 table #23: 81242 bytes OK
+2026/04/27-22:42:52.765 48b8 Delete type=0 #20
+2026/04/27-22:43:25.889 48b8 Level-0 table #25: started
+2026/04/27-22:43:25.894 48b8 Level-0 table #25: 81322 bytes OK
+2026/04/27-22:43:25.897 48b8 Delete type=0 #22
+2026/04/27-22:43:25.898 48b8 Compacting 4@0 + 1@1 files
+2026/04/27-22:43:25.903 48b8 Generated table #26@0: 9 keys, 28010 bytes
+2026/04/27-22:43:25.903 48b8 Compacted 4@0 + 1@1 files => 28010 bytes
+2026/04/27-22:43:25.905 48b8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/27-22:43:25.906 48b8 Delete type=2 #17
+2026/04/27-22:43:25.906 48b8 Delete type=2 #19
+2026/04/27-22:43:25.906 48b8 Delete type=2 #21
+2026/04/27-22:43:25.906 48b8 Delete type=2 #23
+2026/04/27-22:43:25.906 48b8 Delete type=2 #25

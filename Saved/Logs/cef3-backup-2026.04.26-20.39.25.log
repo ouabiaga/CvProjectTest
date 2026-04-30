@@ -1,0 +1,365 @@
+[17488:9320:0426/224904.852:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[17488:9764:0426/224904.893:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[17488:9320:0426/224904.920:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[5404:9672:0426/224914.410:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 15
+[12720:20128:0426/224914.600:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-51E91B2B6F7A6BFF55A76776F26FAF93 will be ignored
+[17488:15388:0426/224915.449:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[5404:9672:0426/224915.896:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 1
+[16492:17320:0426/225048.390:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[16492:17320:0426/225048.390:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[16492:17320:0426/225048.390:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[16492:17320:0426/225048.390:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1x1 (100% of ideal size)
+[16492:17320:0426/225048.456:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[16492:17320:0426/225048.584:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1537x833
+[16492:17320:0426/225048.584:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 1x1 to 1537x833 (100% of ideal size)
+[16492:17320:0426/225048.584:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1537x833
+[12524:15232:0426/225050.372:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 9-D28BF5CC0810B622A485A140DB1CAEBF will be ignored
+[16492:17320:0426/225050.372:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[16492:17320:0426/225050.372:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[16492:17320:0426/225050.372:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1537x833
+[16492:17320:0426/225050.372:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1537x833 (100% of ideal size)
+[5404:9672:0426/225050.762:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225050.824:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225051.139:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1537x833
+[16492:17320:0426/225104.841:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.857:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.873:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.891:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.907:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.923:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.940:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.956:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.973:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225104.989:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.007:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.024:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.074:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.091:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.107:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[16492:17320:0426/225105.123:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #180).
+[5404:9672:0426/225105.191:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225105.247:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225105.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #191).
+[16492:17320:0426/225105.373:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #191).
+[16492:17320:0426/225105.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #191).
+[16492:17320:0426/225105.407:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #191).
+[16492:17320:0426/225105.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #191).
+[16492:17320:0426/225105.440:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #191).
+[16492:17320:0426/225105.456:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #191).
+[5404:9672:0426/225105.519:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225105.585:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225105.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #202).
+[16492:17320:0426/225105.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #202).
+[16492:17320:0426/225105.723:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #202).
+[16492:17320:0426/225105.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #202).
+[16492:17320:0426/225105.756:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #202).
+[16492:17320:0426/225105.773:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #202).
+[16492:17320:0426/225105.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #202).
+[5404:9672:0426/225105.854:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225105.918:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225106.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #213).
+[16492:17320:0426/225106.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #213).
+[16492:17320:0426/225106.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #213).
+[16492:17320:0426/225106.074:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #213).
+[16492:17320:0426/225106.089:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #213).
+[16492:17320:0426/225106.106:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #213).
+[5404:9672:0426/225106.190:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225106.253:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225106.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[16492:17320:0426/225106.374:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[16492:17320:0426/225106.390:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[16492:17320:0426/225106.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[16492:17320:0426/225106.424:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[16492:17320:0426/225106.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[16492:17320:0426/225106.456:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[5404:9672:0426/225106.521:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225106.583:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225106.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #235).
+[16492:17320:0426/225106.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #235).
+[16492:17320:0426/225106.724:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #235).
+[16492:17320:0426/225106.740:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #235).
+[16492:17320:0426/225106.756:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #235).
+[16492:17320:0426/225106.774:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #235).
+[5404:9672:0426/225106.858:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225106.924:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225107.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #246).
+[16492:17320:0426/225107.040:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #246).
+[16492:17320:0426/225107.057:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #246).
+[16492:17320:0426/225107.074:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #246).
+[16492:17320:0426/225107.089:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #246).
+[16492:17320:0426/225107.106:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #246).
+[16492:17320:0426/225107.122:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #246).
+[5404:9672:0426/225107.188:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225107.243:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225107.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #257).
+[16492:17320:0426/225107.374:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #257).
+[16492:17320:0426/225107.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #257).
+[16492:17320:0426/225107.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #257).
+[16492:17320:0426/225107.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #257).
+[16492:17320:0426/225107.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #257).
+[5404:9672:0426/225107.521:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225107.587:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225107.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #268).
+[16492:17320:0426/225107.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #268).
+[16492:17320:0426/225107.724:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #268).
+[16492:17320:0426/225107.740:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #268).
+[16492:17320:0426/225107.756:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #268).
+[16492:17320:0426/225107.773:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #268).
+[16492:17320:0426/225107.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #268).
+[5404:9672:0426/225107.859:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225107.914:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225108.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #279).
+[16492:17320:0426/225108.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #279).
+[16492:17320:0426/225108.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #279).
+[16492:17320:0426/225108.073:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #279).
+[16492:17320:0426/225108.090:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #279).
+[16492:17320:0426/225108.106:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #279).
+[16492:17320:0426/225108.122:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #279).
+[5404:9672:0426/225108.190:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5404:9672:0426/225108.244:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[16492:17320:0426/225108.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #290).
+[16492:17320:0426/225108.373:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #290).
+[16492:17320:0426/225108.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #290).
+[16492:17320:0426/225108.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #290).
+[16492:17320:0426/225108.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #290).
+[16492:17320:0426/225108.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #290).
+[16492:17320:0426/225108.690:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[16492:17320:0426/225108.707:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[16492:17320:0426/225108.724:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[16492:17320:0426/225108.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[16492:17320:0426/225108.756:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[16492:17320:0426/225108.772:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[16492:17320:0426/225108.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[16492:17320:0426/225109.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[16492:17320:0426/225109.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[16492:17320:0426/225109.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[16492:17320:0426/225109.073:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[16492:17320:0426/225109.089:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[16492:17320:0426/225109.106:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[16492:17320:0426/225109.123:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[16492:17320:0426/225109.357:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #323).
+[16492:17320:0426/225109.374:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #323).
+[16492:17320:0426/225109.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #323).
+[16492:17320:0426/225109.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #323).
+[16492:17320:0426/225109.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #323).
+[16492:17320:0426/225109.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #323).
+[16492:17320:0426/225109.455:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #323).
+[16492:17320:0426/225109.690:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[16492:17320:0426/225109.707:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[16492:17320:0426/225109.724:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[16492:17320:0426/225109.740:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[16492:17320:0426/225109.757:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[16492:17320:0426/225109.774:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[16492:17320:0426/225109.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[16492:17320:0426/225110.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #345).
+[16492:17320:0426/225110.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #345).
+[16492:17320:0426/225110.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #345).
+[16492:17320:0426/225110.073:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #345).
+[16492:17320:0426/225110.090:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #345).
+[16492:17320:0426/225110.106:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #345).
+[16492:17320:0426/225110.123:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #345).
+[16492:17320:0426/225110.357:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #356).
+[16492:17320:0426/225110.373:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #356).
+[16492:17320:0426/225110.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #356).
+[16492:17320:0426/225110.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #356).
+[16492:17320:0426/225110.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #356).
+[16492:17320:0426/225110.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #356).
+[16492:17320:0426/225110.456:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #356).
+[16492:17320:0426/225110.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #367).
+[16492:17320:0426/225110.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #367).
+[16492:17320:0426/225110.723:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #367).
+[16492:17320:0426/225110.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #367).
+[16492:17320:0426/225110.757:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #367).
+[16492:17320:0426/225110.774:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #367).
+[16492:17320:0426/225111.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #378).
+[16492:17320:0426/225111.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #378).
+[16492:17320:0426/225111.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #378).
+[16492:17320:0426/225111.073:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #378).
+[16492:17320:0426/225111.089:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #378).
+[16492:17320:0426/225111.105:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #378).
+[16492:17320:0426/225111.122:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #378).
+[16492:17320:0426/225111.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #389).
+[16492:17320:0426/225111.372:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #389).
+[16492:17320:0426/225111.390:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #389).
+[16492:17320:0426/225111.407:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #389).
+[16492:17320:0426/225111.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #389).
+[16492:17320:0426/225111.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #389).
+[16492:17320:0426/225111.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #400).
+[16492:17320:0426/225111.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #400).
+[16492:17320:0426/225111.722:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #400).
+[16492:17320:0426/225111.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #400).
+[16492:17320:0426/225111.757:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #400).
+[16492:17320:0426/225111.772:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #400).
+[16492:17320:0426/225111.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #400).
+[16492:17320:0426/225112.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[16492:17320:0426/225112.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[16492:17320:0426/225112.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[16492:17320:0426/225112.072:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[16492:17320:0426/225112.090:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[16492:17320:0426/225112.106:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[16492:17320:0426/225112.123:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[16492:17320:0426/225112.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #422).
+[16492:17320:0426/225112.374:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #422).
+[16492:17320:0426/225112.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #422).
+[16492:17320:0426/225112.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #422).
+[16492:17320:0426/225112.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #422).
+[16492:17320:0426/225112.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #422).
+[16492:17320:0426/225112.456:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #422).
+[16492:17320:0426/225112.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #433).
+[16492:17320:0426/225112.705:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #433).
+[16492:17320:0426/225112.722:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #433).
+[16492:17320:0426/225112.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #433).
+[16492:17320:0426/225112.756:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #433).
+[16492:17320:0426/225112.772:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #433).
+[16492:17320:0426/225113.024:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #444).
+[16492:17320:0426/225113.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #444).
+[16492:17320:0426/225113.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #444).
+[16492:17320:0426/225113.073:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #444).
+[16492:17320:0426/225113.089:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #444).
+[16492:17320:0426/225113.105:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #444).
+[16492:17320:0426/225113.123:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #444).
+[16492:17320:0426/225113.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #455).
+[16492:17320:0426/225113.373:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #455).
+[16492:17320:0426/225113.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #455).
+[16492:17320:0426/225113.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #455).
+[16492:17320:0426/225113.422:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #455).
+[16492:17320:0426/225113.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #455).
+[16492:17320:0426/225113.456:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #455).
+[16492:17320:0426/225113.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[16492:17320:0426/225113.705:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[16492:17320:0426/225113.722:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[16492:17320:0426/225113.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[16492:17320:0426/225113.757:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[16492:17320:0426/225113.773:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[16492:17320:0426/225113.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[16492:17320:0426/225114.022:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #477).
+[16492:17320:0426/225114.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #477).
+[16492:17320:0426/225114.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #477).
+[16492:17320:0426/225114.072:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #477).
+[16492:17320:0426/225114.090:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #477).
+[16492:17320:0426/225114.106:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #477).
+[16492:17320:0426/225114.123:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #477).
+[16492:17320:0426/225114.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #488).
+[16492:17320:0426/225114.372:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #488).
+[16492:17320:0426/225114.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #488).
+[16492:17320:0426/225114.405:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #488).
+[16492:17320:0426/225114.422:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #488).
+[16492:17320:0426/225114.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #488).
+[16492:17320:0426/225114.455:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #488).
+[16492:17320:0426/225114.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #499).
+[16492:17320:0426/225114.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #499).
+[16492:17320:0426/225114.722:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #499).
+[16492:17320:0426/225114.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #499).
+[16492:17320:0426/225114.755:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #499).
+[16492:17320:0426/225114.773:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #499).
+[16492:17320:0426/225114.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #499).
+[16492:17320:0426/225115.022:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #510).
+[16492:17320:0426/225115.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #510).
+[16492:17320:0426/225115.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #510).
+[16492:17320:0426/225115.072:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #510).
+[16492:17320:0426/225115.089:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #510).
+[16492:17320:0426/225115.105:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #510).
+[16492:17320:0426/225115.122:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #510).
+[16492:17320:0426/225115.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #521).
+[16492:17320:0426/225115.372:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #521).
+[16492:17320:0426/225115.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #521).
+[16492:17320:0426/225115.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #521).
+[16492:17320:0426/225115.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #521).
+[16492:17320:0426/225115.440:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #521).
+[16492:17320:0426/225115.455:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #521).
+[16492:17320:0426/225115.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #532).
+[16492:17320:0426/225115.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #532).
+[16492:17320:0426/225115.722:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #532).
+[16492:17320:0426/225115.740:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #532).
+[16492:17320:0426/225115.756:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #532).
+[16492:17320:0426/225115.773:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #532).
+[16492:17320:0426/225115.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #532).
+[16492:17320:0426/225116.022:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #543).
+[16492:17320:0426/225116.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #543).
+[16492:17320:0426/225116.055:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #543).
+[16492:17320:0426/225116.072:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #543).
+[16492:17320:0426/225116.090:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #543).
+[16492:17320:0426/225116.105:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #543).
+[16492:17320:0426/225116.122:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #543).
+[16492:17320:0426/225116.355:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #554).
+[16492:17320:0426/225116.373:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #554).
+[16492:17320:0426/225116.390:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #554).
+[16492:17320:0426/225116.405:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #554).
+[16492:17320:0426/225116.423:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #554).
+[16492:17320:0426/225116.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #554).
+[16492:17320:0426/225116.456:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #554).
+[16492:17320:0426/225116.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #565).
+[16492:17320:0426/225116.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #565).
+[16492:17320:0426/225116.722:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #565).
+[16492:17320:0426/225116.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #565).
+[16492:17320:0426/225116.755:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #565).
+[16492:17320:0426/225116.772:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #565).
+[16492:17320:0426/225116.789:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #565).
+[16492:17320:0426/225117.022:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #576).
+[16492:17320:0426/225117.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #576).
+[16492:17320:0426/225117.055:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #576).
+[16492:17320:0426/225117.072:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #576).
+[16492:17320:0426/225117.089:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #576).
+[16492:17320:0426/225117.105:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #576).
+[16492:17320:0426/225117.122:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #576).
+[16492:17320:0426/225117.356:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #587).
+[16492:17320:0426/225117.373:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #587).
+[16492:17320:0426/225117.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #587).
+[16492:17320:0426/225117.405:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #587).
+[16492:17320:0426/225117.422:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #587).
+[16492:17320:0426/225117.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #587).
+[16492:17320:0426/225117.455:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #587).
+[16492:17320:0426/225117.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #598).
+[16492:17320:0426/225117.705:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #598).
+[16492:17320:0426/225117.722:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #598).
+[16492:17320:0426/225117.740:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #598).
+[16492:17320:0426/225117.755:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #598).
+[16492:17320:0426/225117.772:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #598).
+[16492:17320:0426/225118.023:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #609).
+[16492:17320:0426/225118.039:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #609).
+[16492:17320:0426/225118.055:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #609).
+[16492:17320:0426/225118.072:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #609).
+[16492:17320:0426/225118.090:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #609).
+[16492:17320:0426/225118.105:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #609).
+[16492:17320:0426/225118.123:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #609).
+[16492:17320:0426/225118.355:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #620).
+[16492:17320:0426/225118.372:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #620).
+[16492:17320:0426/225118.389:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #620).
+[16492:17320:0426/225118.405:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #620).
+[16492:17320:0426/225118.422:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #620).
+[16492:17320:0426/225118.438:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #620).
+[16492:17320:0426/225119.355:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #641).
+[16492:17320:0426/225119.372:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #641).
+[16492:17320:0426/225119.390:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #641).
+[16492:17320:0426/225119.406:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #641).
+[16492:17320:0426/225119.422:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #641).
+[16492:17320:0426/225119.439:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #641).
+[16492:17320:0426/225119.455:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #641).
+[16492:17320:0426/225119.689:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #652).
+[16492:17320:0426/225119.706:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #652).
+[16492:17320:0426/225119.723:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #652).
+[16492:17320:0426/225119.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #652).
+[16492:17320:0426/225119.755:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #652).
+[16492:17320:0426/225119.772:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #652).
+[16492:17320:0426/225119.788:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #652).
+[16492:17320:0426/225157.059:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #979).
+[16492:17320:0426/225157.077:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #979).
+[16492:17320:0426/225157.093:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #979).
+[16492:17320:0426/225157.148:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #981).
+[16492:17320:0426/225157.159:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #981).
+[16492:17320:0426/225157.443:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #992).
+[16492:17320:0426/225157.492:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #994).
+[16492:17320:0426/225157.510:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #994).
+[16492:17320:0426/225157.524:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #994).
+[16492:17320:0426/225157.592:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #997).
+[16492:17320:0426/225157.642:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #999).
+[16492:17320:0426/225157.658:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #999).
+[16492:17320:0426/225157.725:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #1002).
+[16492:17320:0426/225157.776:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #1004).
+[16492:17320:0426/225157.792:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #1004).
+[16492:17320:0426/225157.843:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #1006).
+[16492:17320:0426/225157.859:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #1006).
+[16492:17320:0426/225157.876:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #1006).
+[17488:9320:0426/233925.441:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
