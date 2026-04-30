@@ -15,13 +15,14 @@ Level design için dış kaynaklardan alınan assetler kullanılmıştır.
 - Script yazımı (oyun mantığı, trigger sistemleri, atmosfer kontrolü)
 
 ## 🚀 Nasıl Çalıştırılır
-1. Repoyu klonlayın veya indirin.  
-2. Unity/UE5 ile açın.  
-3. `Play` tuşuna basarak oyunu çalıştırın.  
-4. Çalışır build için [Releases](link) bölümünden indirilebilir sürümü kullanabilirsiniz.
+1. Repoyu klonlayın veya indirin.
+2. rar dosyasının içindeki dosyayı rardan ayırın
+3. Unity/UE5 ile açın.  
+4. `Play` tuşuna basarak oyunu çalıştırın.  
+5. Çalışır build için [Releases](link) bölümünden indirilebilir sürümü kullanabilirsiniz.
 
 ## 📜 Lisans
-Kodlar Burak tarafından yazılmıştır.  
+Kodlar _serpten_ tarafından yazılmıştır.  
 Assetler ilgili sahiplerine aittir.  
 Proje eğitim ve portföy amaçlıdır.
 
@@ -43,12 +44,13 @@ Level design uses external assets from Fab.com.
 - Wrote scripts for game logic, triggers, and atmosphere control
 
 ## 🚀 How to Run
-1. Clone or download the repository.  
-2. Open with Unity/UE5.  
-3. Press `Play` to run the game.  
-4. For a working build, download from [Releases](link).
+1. Clone or download the repository.
+2. Extract the file inside the rar file.
+3. Open with Unity/UE5.  
+4. Press `Play` to run the game.  
+5. For a working build, download from [Releases](link).
 
 ## 📜 License
-Code authored by Burak.  
+Code authored by _serpten_.  
 Assets belong to their original creators.  
 Project is for educational and portfolio purposes.
