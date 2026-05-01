@@ -17,7 +17,7 @@ Level design için dış kaynaklardan alınan assetler kullanılmıştır.
 ## 🚀 Nasıl Çalıştırılır
 1. Repoyu klonlayın veya indirin.
 2. rar dosyasının içindeki dosyayı rardan ayırın
-3. Unity/UE5 ile açın.  
+3. UE5 ile açın.  
 4. `Play` tuşuna basarak oyunu çalıştırın.  
 5. Çalışır build için [Releases](link) bölümünden indirilebilir sürümü kullanabilirsiniz.
 
@@ -46,7 +46,7 @@ Level design uses external assets from Fab.com.
 ## 🚀 How to Run
 1. Clone or download the repository.
 2. Extract the file inside the rar file.
-3. Open with Unity/UE5.  
+3. Open with UE5.  
 4. Press `Play` to run the game.  
 5. For a working build, download from [Releases](link).
 
