@@ -2,7 +2,7 @@
 
 ## 🎮 Proje Açıklaması (Türkçe)
 Bu proje, Unity/Unreal Engine kullanılarak geliştirilmiş kısa bir korku oyunu demosudur.  
-Oyun mantığı ve kodlama Burak tarafından geliştirilmiştir.  
+Oyun mantığı ve kodlama Serpten tarafından geliştirilmiştir.  
 Level design için dış kaynaklardan alınan assetler kullanılmıştır.
 
 ## 🛠️ Kullanılan Assetler
@@ -31,7 +31,7 @@ Proje eğitim ve portföy amaçlıdır.
 
 ## 🎮 Project Description (English)
 This project is a short horror game demo developed with Unity/Unreal Engine.  
-Game logic and coding were developed by Burak.  
+Game logic and coding were developed by  Serpten.  
 Level design uses external assets from Fab.com.
 
 ## 🛠️ Assets Used
